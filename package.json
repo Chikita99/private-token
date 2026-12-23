@@ -1,0 +1,13 @@
+{
+  "name": "storefront-checks",
+  "version": "0.3.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.0"
+  }
+}
